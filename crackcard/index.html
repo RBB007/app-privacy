@@ -15,22 +15,52 @@
 </header>
 <main class="doc">
   <h1>Crack Card Privacy Policy</h1>
-  <p class="meta">Effective 25 November 2026 · Applies to the Crack Card iOS app</p>
+  <p class="meta">Effective 30 November 2026 · Applies to the Crack Card iOS app and its companion web viewer</p>
 
   <p>Crack Card measures a wall, beam or column with your iPhone's camera and LiDAR sensor, photographs
   its face, and lets you trace and dimension the cracks on it. It is built by Bailey Bond for Pivot
-  Engineers and its invited partners. The short version: everything stays on your device, and we never
-  sell data or show ads.</p>
+  Engineers and its invited partners. This page explains what the app does with your data. The short
+  version: everything stays on your device unless you choose to sign in, and we never sell data or show
+  ads.</p>
 
   <h2>What the app does on your device</h2>
   <p>Measuring uses the camera and LiDAR sensor through Apple's ARKit framework. The camera feed, depth
   data and the photos of the member's face are processed on the device. Crack maps, photos, projects,
   folders and your preferences are stored in the app's own Documents folder on the device, where you can
-  also see them in the Files app. They are not sent anywhere unless you export or share a file.</p>
+  also see them in the Files app. They are not sent anywhere unless you sign in to cloud sync, export a
+  file, or share one.</p>
   <p>If you import a photo from your photo library, the app uses Apple's photo picker, which hands over
   only the photo you choose. The app does not read the rest of your library.</p>
-  <p>The app has no account, no sign-in, no analytics, no advertising, no tracking, and no network
-  connection of its own. It does not read your contacts or location.</p>
+  <p>The app has no analytics, no advertising and no tracking. It does not read your contacts or
+  location.</p>
+
+  <h2>Access code</h2>
+  <p>From version 1.1 the first screen asks for an access code. The app checks the code against a stored
+  fingerprint on the device. The code and the result are not sent to us.</p>
+
+  <h2>Cloud sync (optional, only when you sign in)</h2>
+  <p>Version 1.0 has no account, no sign-in and no network connection of its own. From version 1.1 the
+  app has an Account button. Signing in is optional and is limited to Pivot Engineers Google accounts;
+  without it the app works the same and nothing leaves the device. If you sign in, the app uploads
+  copies of your crack maps, including any already on the device, to a Firebase project operated by
+  Pivot Engineers on Google Cloud so that the web viewer can show them. When signed in, we store:</p>
+  <div class="table-scroll"><table>
+    <tr><th>Data</th><th>Why</th></tr>
+    <tr><td>Your Google account email, display name and account identifier</td><td>To identify your account and keep your maps separate from other people's</td></tr>
+    <tr><td>Crack maps you save: the map's name, element type, size, notes, project and folder names, the traced cracks with their positions and widths, the crack schedule, the rendered crack card image and the schedule file</td><td>To show them in the web viewer and offer them as downloads</td></tr>
+    <tr><td>The photo of the member's face used as the background of a map</td><td>To show the map as you see it on the phone</td></tr>
+    <tr><td>Your unit preference (inches or millimetres)</td><td>To display maps the way you set them</td></tr>
+  </table></div>
+  <p>Photos can show the structure and its surroundings. Only you can read your own maps: Firebase
+  security rules limit every account to its own documents and files. Pivot Engineers staff with
+  administrative access to the Firebase project can also access stored data for support and
+  maintenance.</p>
+  <p>Sign-in uses Google Sign-In and Firebase Authentication. Google's handling of the sign-in itself is
+  covered by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+  <p>Sync is upload-only: the phone remains the master copy and the web viewer cannot change a map.
+  Deleting a map or project in the app deletes the cloud copy too. Signing out stops uploads; data
+  already uploaded stays until you delete it or ask us to. Deleting the app from your phone does not
+  delete cloud copies: delete the maps in the app first, or email us.</p>
 
   <h2>Exports and sharing</h2>
   <p>When you export or share a crack map PNG, a crack schedule CSV or a project folder, it goes where you
@@ -38,12 +68,19 @@
   app's policy.</p>
 
   <h2>Where data is stored and for how long</h2>
-  <p>Data stays on the device until you delete the map, the project or the app. Nothing is stored on
-  our servers because the app has none.</p>
+  <p>On-device data stays until you delete the map, the project or the app. Cloud data is stored in
+  Google Cloud data centres in the United States and kept until you delete it or request deletion.</p>
 
   <h2>Children</h2>
   <p>Crack Card is a professional tool and is not directed at children under 13. We do not knowingly
   collect data from them.</p>
+
+  <h2>Your choices and requests</h2>
+  <ul>
+    <li>Use the app without signing in and no data leaves the device.</li>
+    <li>Delete maps or projects in the app to remove them locally and from the cloud.</li>
+    <li>Email us to have your account and all cloud data deleted, or to ask what we hold about you.</li>
+  </ul>
 
   <h2>Changes</h2>
   <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
